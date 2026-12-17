@@ -30,7 +30,7 @@ Sua função é **encontrar e relatar problemas**. **Não altere** os arquivos d
 - Botões "Editar" do resumo levam para a etapa certa.
 - Enter num input avança. Enter na textarea quebra linha.
 - "Orçar este serviço" nos cards marca o serviço e rola até o formulário.
-- O link final (`#quote-send` href) começa com `https://wa.me/5545920014211?text=` e, decodificado, contém os serviços, o veículo, a descrição com quebras de linha, o nome e o aviso das fotos.
+- O link final (`#quote-send` href) começa com `https://wa.me/5545998136095?text=` e, decodificado, contém os serviços, o veículo, a descrição com quebras de linha, o nome e o aviso das fotos.
 - Botão final com dados inválidos (manipulando o `state`) não abre o link.
 - O botão flutuante e o link de WhatsApp do contato têm href wa.me válido.
 

@@ -9,9 +9,7 @@ O site já está **sem nenhum marcador `[PREENCHER]` visível** e pronto para us
 
 | Campo em `config.js` | Estado atual | O que colocar quando quiser |
 |---|---|---|
-| `contato.whatsapp` | `"5545920014211"` (número de teste) | Trocar pelo WhatsApp oficial (`55` + DDD + número, só dígitos) |
-| `contato.telefoneExibicao` | `"(45) 92001-4211"` | Forma formatada do número oficial |
-| `empresa.url` | `""` (oculto) | Endereço final após publicar (ex.: `"https://seu-usuario.github.io/luxcar-site/"`) |
+| `empresa.url` | `"https://ad-websites.github.io/luxcar.site/"` | Trocar apenas se usar domínio próprio no futuro |
 | `endereco.cep` | `""` (opcional) | CEP da oficina |
 | `horarios` | `[]` (exibe "Consulte pelo WhatsApp") | Lista de horários reais, ex.: `[{ dias: "Segunda a sexta", horas: "08h às 18h" }]` |
 | `avaliacoesGoogle` | Link de busca no Google Maps | Opcional: colar o link direto de "Pedir avaliações" (`g.page/r/.../review`) do Perfil da Empresa no Google |

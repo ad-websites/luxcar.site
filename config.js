@@ -20,11 +20,10 @@ window.LUXCAR_CONFIG = {
   },
 
   contato: {
-    // WhatsApp: só números, com DDI 55 + DDD + número.
-    // Número de teste — trocar pelo número oficial quando desejar.
-    whatsapp: "5545920014211",
+    // WhatsApp oficial: só números, com DDI 55 + DDD + número.
+    whatsapp: "5545998136095",
     // Como o telefone aparece escrito no site:
-    telefoneExibicao: "(45) 92001-4211",
+    telefoneExibicao: "(45) 99813-6095",
     instagram: "luxcar277", // só o usuário, sem @
     email: "",
   },
